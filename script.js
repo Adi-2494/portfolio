@@ -39,7 +39,6 @@ document.querySelectorAll(".reveal").forEach((el) => revealObserver.observe(el))
 const roles = [
   "AI Engineer",
   "AI Quality Engineer",
-  "LLM Evaluation Specialist",
   "GenAI Builder",
 ];
 const typeTarget = document.getElementById("typeTarget");
